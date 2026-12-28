@@ -1,0 +1,27 @@
+{
+  "eos_id": "eos5f0j",
+  "slug": "checkmol-functional-groups",
+  "task": "Representation",
+  "subtask": "Featurization",
+  "status": "no_training_set",
+  "label_origin": "none",
+  "negatives": "none",
+  "training_subset": "none",
+  "data_match": "none",
+  "libraries": [
+    {
+      "name": "none",
+      "status": "none",
+      "dataset_role": "none",
+      "reason_code": "rules",
+      "reason": "CheckMol counts 204 functional group types with explicit chemical rules; nothing fitted.",
+      "evidence": "model/framework/code/main.py: subprocess run of checkmol -p; functional_groups.csv holds feature names, group numbers and codes; checkmol.pas opens only the input molfile (line 10394); the bundled x86_64 program was run and opens only the input molecule; model/checkpoints holds only .gitkeep",
+      "confidence": "high"
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and provenance.csv)",
+    "collected": "October 2026",
+    "converted": "2026-12-28"
+  }
+}
